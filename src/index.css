@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0a0f1e;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --surface: rgba(15,23,42,0.86);
+  --surface-strong: rgba(10,15,30,0.92);
+  --border: rgba(37,99,235,.2);
+  --link: #60a5fa;
+  --card-hover: rgba(37,99,235,0.1);
+  --nav-bg: rgba(10,15,30,0.92);
+  --code-light: #60a5fa;
+  --title: #f1f5f9;
+  --secondary: #7c3aed;
+  --accent: #64748b;
+  --card: rgba(15,23,42,0.8);
+  --soft-bg: rgba(37,99,235,0.04);
+  --soft-border: rgba(37,99,235,0.2);
+  --placeholder-text: #94a3b8;
+  --purple-text: #c4b5fd;
+  --success: #34d399;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  transition: background .3s ease, color .3s ease;
+}
+
+body.light {
+  --bg: #f8fafc;
+  --text: #0f172a;
+  --muted: #475569;
+  --surface: rgba(255,255,255,0.92);
+  --surface-strong: rgba(248,250,252,0.96);
+  --border: rgba(59,130,246,.16);
+  --link: #1d4ed8;
+  --card-hover: rgba(59,130,246,0.12);
+  --nav-bg: rgba(255,255,255,0.88);
+  --code-light: #1d4ed8;
+  --title: #0f172a;
+  --secondary: #6d28d9;
+  --accent: #64748b;
+  --card: rgba(255,255,255,0.92);
+  --soft-bg: rgba(37,99,235,0.04);
+  --soft-border: rgba(37,99,235,0.2);
+  --placeholder-text: #475569;
+  --purple-text: #6d28d9;
+  --success: #047857;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: #2563eb; border-radius: 3px; }
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37,99,235,.2); }
+  50% { box-shadow: 0 0 0 20px rgba(37,99,235,0); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes skillFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes skillGlow {
+  0% { box-shadow: 0 0 0 0 rgba(37,99,235,0.4); }
+  50% { box-shadow: 0 0 20px 10px rgba(37,99,235,0); }
+  100% { box-shadow: 0 0 0 0 rgba(37,99,235,0); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
